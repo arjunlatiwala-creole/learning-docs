@@ -1,7 +1,7 @@
 # AWS_Partner:(FDE)_02
 
 - **Thread ID:** `898ccb82-89e5-4edc-813f-875944defcf2`
-- **Messages:** 93
+- **Messages:** 104
 
 ---
 
@@ -76,7 +76,7 @@ What would you like to do next based on this analysis?
 
 ## User (Turn 3) — 2026-12-11 04:58 PM IST (11:28 AM UTC)
 
-Now similarly I am going to give the next lab from this ![image.png](t3-context://v1/image/image_73eda6a7-f442-474c-a4ae-9467846e1718) "SimuLearnAWS SimuLearn: Ontology-Grounded Polyglot Persistence for Agentic Applications" are you ready??
+Now similarly I am going to give the next lab from this ![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-9c28053b-2698-4cfa-b6f3-b4bcb1c64319.png) "SimuLearnAWS SimuLearn: Ontology-Grounded Polyglot Persistence for Agentic Applications" are you ready??
 
 ---
 
@@ -177,6 +177,8 @@ Go ahead and click **Start**, and paste or screenshot the next screen (customer 
 
 It opened this
 
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-fb3d0128-133b-4015-8c21-9ee571dd1124.png)
+
 ---
 
 ## Assistant — 2026-12-11 05:03 PM IST (11:33 AM UTC)
@@ -217,6 +219,8 @@ Go ahead and click **Start** in **Scripted Mode**, move through **Scripted Dialo
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
 
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-f1c7b081-36b3-434d-9ea6-d6bdb5dc2a1e.png)
+
 ---
 
 ## Assistant — 2026-12-11 05:05 PM IST (11:35 AM UTC)
@@ -250,7 +254,7 @@ That's exactly what we need. Let's scope it.
 ```
 
 
-![image.png](t3-context://v1/image/image_43447571-c5ab-4987-9cb7-c19ef6ba61a6)
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-a975a047-fdfa-4000-9648-7c56c26a5e02.png)
 
 ---
 
@@ -311,17 +315,21 @@ Ready to click **START >** and jump into **Learn → Practice**?
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
 
----
-
-## Assistant — 2026-12-11 05:11 PM IST (11:41 AM UTC)
-
-Click **Continue**, then move through **1 Learn** (or click **2 Practice** at the top) so the AWS Lab environment starts provisioning. Send a screenshot once **Practice** opens!
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-b6fccbdd-81d3-4423-bf46-546e9b315bcd.png)
 
 ---
 
 ## User (Turn 13) — 2026-12-11 05:11 PM IST (11:41 AM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-4d322734-9d1f-41ff-8ac2-abc9d712c9b1.png)
+
+---
+
+## Assistant — 2026-12-11 05:11 PM IST (11:41 AM UTC)
+
+Click **Continue**, then move through **1 Learn** (or click **2 Practice** at the top) so the AWS Lab environment starts provisioning. Send a screenshot once **Practice** opens!
 
 ---
 
@@ -334,6 +342,8 @@ Click **Continue**, then click **2 Practice** at the top (wait for **Open AWS Co
 ## User (Turn 14) — 2026-12-11 05:12 PM IST (11:42 AM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-67fa77ea-4c2d-4962-b60c-ad50f781e387.png)
 
 ---
 
@@ -349,6 +359,9 @@ Great—**Open AWS Console** is already green!
 ## User (Turn 15) — 2026-12-11 05:13 PM IST (11:43 AM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-7396de71-0267-42cf-a37e-e370703f4740.png)
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-f176a2c8-cce8-4dfc-9598-958eabb2535d.png)
 
 ---
 
@@ -366,6 +379,8 @@ Click **Continue** on the **Practice** screen to start the guided steps!
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
 
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-a7e5e0a0-d804-4096-a994-7ed8f2e854f9.png)
+
 ---
 
 ## Assistant — 2026-12-11 05:14 PM IST (11:44 AM UTC)
@@ -379,6 +394,8 @@ Send a screenshot anytime a step is unclear or has code/commands you want checke
 ## User (Turn 17) — 2026-12-11 05:15 PM IST (11:45 AM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-1e2f9de0-2b15-4162-82ec-ccae89c2d4b0.png)
 
 ---
 
@@ -400,6 +417,8 @@ Then keep stepping through **Practice** (`>`). Let me know if any command errors
 ## User (Turn 18) — 2026-12-11 05:17 PM IST (11:47 AM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-b613c957-0794-4d8b-9f6e-e032e7a4911b.png)
 
 ---
 
@@ -431,7 +450,7 @@ It should print `EVIDENCE_BUCKET=coa-evidence-...`. Once it does, click **`>`** 
 
 ## User (Turn 20) — 2026-12-11 05:21 PM IST (11:51 AM UTC)
 
-I skipped the practice lets do DIY ![image.png](t3-context://v1/image/image_8e7e51f0-8295-47cb-b732-10343631b437)
+I skipped the practice lets do DIY ![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-70f1776d-533a-4526-8f0f-c5a7e613dbc9.png)
 
 ---
 
@@ -451,6 +470,8 @@ Great—the **Solution Validation Method** already gives away the exact checks!
 ## User (Turn 21) — 2026-12-11 05:22 PM IST (11:52 AM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-8b32964f-f3ae-4c00-8625-3bb3a8172cc3.png)
 
 ---
 
@@ -484,6 +505,8 @@ The **Validation Form** just needs **`Evidence bucket name`** (`coa-evidence-...
 ## User (Turn 22) — 2026-12-11 05:24 PM IST (11:54 AM UTC)
 
 There's no such permission
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-1389d233-892f-4b05-95a9-081b08aad918.png)
 
 ---
 
@@ -593,7 +616,7 @@ drwxr-xr-x. 2 ec2-user ec2-user 16384 Dec 11 11:38 **pycache**
 
 ---
 
-## Assistant — 2026-12-11 05:29 PM IST (11:59 AM UTC)
+## Assistant — 2026-12-11 05:28 PM IST (11:58 AM UTC)
 
 Great—your **`Evidence bucket name`** for the Validation Form is **`coa-evidence-1a93c340`** (keep that handy for the end!).
 
@@ -881,6 +904,8 @@ echo "=== emit_evidence.py ===" && cat -n src/emit_evidence.py
 ## User (Turn 27) — 2026-12-11 05:29 PM IST (11:59 AM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-9e357e6e-d89f-4be1-9ccd-2bf1f33484e8.png)
 
 ---
 
@@ -1711,7 +1736,7 @@ echo "=== ingestion.py ===" && cat -n src/ingestion.py
 
 ---
 
-## Assistant — 2026-12-11 05:33 PM IST (12:03 PM UTC)
+## Assistant — 2026-12-11 05:32 PM IST (12:02 PM UTC)
 
 `"implicitDeny"` — the IAM boundary on `McpVectorRole` is now closed!
 
@@ -2333,7 +2358,7 @@ Go back to SimuLearn's **Validation Form** (with **`coa-evidence-1a93c340`** ent
 
 ## User (Turn 34) — 2026-12-11 05:38 PM IST (12:08 PM UTC)
 
-We did it ![image.png](t3-context://v1/image/image_38789f1a-bb30-47d5-a4d7-1dad5074c8fa)
+We did it ![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-aadc5b97-4966-4543-84f8-970d421baf6e.png)
 
 ---
 
@@ -2348,6 +2373,9 @@ Let me know if you want to tackle **AWS Databases for Agentic AI Demonstrated** 
 ## User (Turn 35) — 2026-12-11 05:39 PM IST (12:09 PM UTC)
 
 Now from these tell me which one is devops related?
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-6cb5f7a3-8b06-4355-afb6-2bb164d6d38a.png)
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-affe24e7-6d50-45c5-aebe-13fd94e99341.png)
 
 ---
 
@@ -2478,7 +2506,7 @@ Hints:
     To fix latency, replace the Retrieval GetItem loop with batch_get_item, then run roll_runtime.sh --dispatch parallel.
     To root-cause the incident, join a failing trace_id to its zero-candidate context.retrieval span. Compute the alarm rate as ungrounded ÷ total turns.
 ```
-![image.png](t3-context://v1/image/image_3ee7c663-cc1a-4b4b-b5bd-c9ef904e604a) 
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-02e0d4bd-aa0a-4a33-a17f-7516738a6893.png) 
 
 
 Lets start
@@ -2503,6 +2531,8 @@ Let's get right into it!
 ## User (Turn 40) — 2026-12-11 05:47 PM IST (12:17 PM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-c65778bd-9835-44e5-967b-7a50da149ed0.png)
 
 ---
 
@@ -2539,6 +2569,8 @@ Let me know what you see!
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
 
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-c08061f4-8455-4044-b88a-43c5267c5f70.png)
+
 ---
 
 ## Assistant — 2026-12-11 05:52 PM IST (12:22 PM UTC)
@@ -2550,6 +2582,10 @@ CloudShell is disabled in this lab too—click **`2 Practice`** at the top of Si
 ## User (Turn 43) — 2026-12-11 05:52 PM IST (12:22 PM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-2d9240ca-5bc4-4fdd-af6d-a2f2375b6ee9.png)
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-9c9793dd-9e86-4526-a81a-381b9c3b8c7d.png)
+![image.png](./images/898ccb82-89e5-4edc-813f-875944defcf2-38a4017c-1300-4f1b-97db-dfdff661e2fd.png)
 
 ---
 
@@ -3667,5 +3703,1104 @@ echo "=== supervisor/app.py ===" && cat -n starter/supervisor/app.py
    245          print(json.dumps(invoke({"query": "running shoes"})))
 [ec2-user@ip-10-0-0-151 environment]$ 
 ```
+
+---
+
+## Assistant — 2026-12-11 06:00 PM IST (12:30 PM UTC)
+
+I have all 4 starter files mapped out. Let's patch all 4 (`ranking`, `recommendation`, `retrieval`, and `supervisor`) with the full OpenTelemetry instrumentation, `CostLedger` + `CostUSD` recording, `trace_id` log correlation, and the `batch_get_item` latency fix in `retrieval`.
+
+Run this in your VS Code terminal:
+
+```bash
+python3 - << 'EOF'
+from pathlib import Path
+
+# ── 1. ranking/handler.py ──────────────────────────────────────────────────────
+ranking_code = '''import json
+import logging
+import os
+import time
+from decimal import Decimal
+from typing import Any
+
+import boto3
+from opentelemetry import trace
+
+tracer = trace.get_tracer(__name__)
+
+logger = logging.getLogger()
+logger.setLevel(logging.INFO)
+
+MODEL_ID = os.environ.get("MODEL_ID", "amazon.nova-pro-v1:0")
+COST_LEDGER_TABLE = os.environ.get("COST_LEDGER_TABLE", "CostLedger")
+COST_METRIC_NAMESPACE = os.environ.get("COST_METRIC_NAMESPACE", "LabAgentObservability")
+AGENT_ID = os.environ.get("AGENT_ID", "ranking")
+
+PRICE_PER_1K_INPUT = 0.0008
+PRICE_PER_1K_OUTPUT = 0.0032
+PRICE_PER_1K_CACHE_READ = 0.00008
+PRICE_PER_1K_CACHE_WRITE = 0.0010
+
+bedrock = boto3.client("bedrock-runtime")
+cloudwatch = boto3.client("cloudwatch")
+dynamodb = boto3.resource("dynamodb")
+ledger = dynamodb.Table(COST_LEDGER_TABLE)
+
+
+def _current_trace_id() -> str:
+    span = trace.get_current_span()
+    ctx = span.get_span_context() if span else None
+    return format(ctx.trace_id, "032x") if ctx and ctx.trace_id else ""
+
+
+def _log(record: dict[str, Any]) -> None:
+    record.setdefault("agent", AGENT_ID)
+    tid = _current_trace_id()
+    if tid:
+        record.setdefault("trace_id", tid)
+    logger.info(json.dumps(record))
+
+
+def _record_cost(
+    conversation_id: str,
+    tier: str,
+    in_tokens: int,
+    out_tokens: int,
+    cache_read: int = 0,
+    cache_write: int = 0,
+) -> float:
+    cost = (
+        (in_tokens / 1000.0) * PRICE_PER_1K_INPUT
+        + (out_tokens / 1000.0) * PRICE_PER_1K_OUTPUT
+        + (cache_read / 1000.0) * PRICE_PER_1K_CACHE_READ
+        + (cache_write / 1000.0) * PRICE_PER_1K_CACHE_WRITE
+    )
+    now_ms = int(time.time() * 1000)
+    ledger.put_item(
+        Item={
+            "agent_id": AGENT_ID,
+            "entry_id": f"{conversation_id}#{now_ms}",
+            "conversation_id": conversation_id,
+            "customer_tier": tier,
+            "model_id": MODEL_ID,
+            "input_tokens": in_tokens,
+            "output_tokens": out_tokens,
+            "cache_read_input_tokens": cache_read,
+            "cache_write_input_tokens": cache_write,
+            "cost_usd": Decimal(str(round(cost, 8))),
+            "timestamp": now_ms,
+        }
+    )
+    cloudwatch.put_metric_data(
+        Namespace=COST_METRIC_NAMESPACE,
+        MetricData=[
+            {
+                "MetricName": "CostUSD",
+                "Dimensions": [
+                    {"Name": "AgentId", "Value": AGENT_ID},
+                    {"Name": "Model", "Value": MODEL_ID},
+                    {"Name": "CustomerTier", "Value": tier},
+                ],
+                "Value": cost,
+                "Unit": "None",
+            }
+        ],
+    )
+    return cost
+
+
+def _converse(
+    candidates: list[dict[str, Any]], instruction_prefix: str
+) -> tuple[str, int, int, int, int]:
+    ranking_ask = (
+        "Rank these candidate products for the shopper, best first:\\n"
+        + json.dumps(candidates)[:3000]
+    )
+    resp = bedrock.converse(
+        modelId=MODEL_ID,
+        messages=[
+            {
+                "role": "user",
+                "content": [
+                    {"text": instruction_prefix},
+                    {"cachePoint": {"type": "default"}},
+                    {"text": ranking_ask},
+                ],
+            }
+        ],
+        inferenceConfig={"maxTokens": 256, "temperature": 0.2},
+    )
+    usage = resp["usage"]
+    text = resp["output"]["message"]["content"][0]["text"]
+    return (
+        text,
+        int(usage["inputTokens"]),
+        int(usage["outputTokens"]),
+        int(usage.get("cacheReadInputTokens", 0)),
+        int(usage.get("cacheWriteInputTokens", 0)),
+    )
+
+
+def handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
+    body: dict[str, Any] = (
+        json.loads(event["body"]) if isinstance(event.get("body"), str) else event
+    )
+    candidates: list[dict[str, Any]] = body.get("candidates", [])
+    query: str = body.get("query", "")
+    conversation_id: str = body.get("conversation_id", "conv-unknown")
+    tier: str = body.get("customer_tier", "standard")
+    instruction_prefix: str = body.get("instruction_prefix", "")
+    rank_input = candidates if candidates else [{"query": query}]
+
+    with tracer.start_as_current_span("llm.inference") as span:
+        ranked, in_tok, out_tok, cache_read, cache_write = _converse(
+            rank_input, instruction_prefix
+        )
+        cost = _record_cost(
+            conversation_id, tier, in_tok, out_tok, cache_read, cache_write
+        )
+        span.set_attribute("gen_ai.request.model", MODEL_ID)
+        span.set_attribute("customer.tier", tier)
+        span.set_attribute("conversation.id", conversation_id)
+        span.set_attribute("gen_ai.usage.input_tokens", in_tok)
+        span.set_attribute("gen_ai.usage.output_tokens", out_tok)
+        span.set_attribute("gen_ai.usage.cache_read_input_tokens", cache_read)
+        span.set_attribute("gen_ai.usage.cache_write_input_tokens", cache_write)
+        span.set_attribute("cost.usd", cost)
+
+        _log(
+            {
+                "turn": "ranking",
+                "conversation_id": conversation_id,
+                "customer_tier": tier,
+                "input_tokens": in_tok,
+                "output_tokens": out_tok,
+                "cache_read_input_tokens": cache_read,
+                "cache_write_input_tokens": cache_write,
+                "cost_usd": cost,
+                "error": None,
+            }
+        )
+
+    return {
+        "statusCode": 200,
+        "body": json.dumps(
+            {
+                "conversation_id": conversation_id,
+                "ranked": ranked,
+                "cost_usd": cost,
+            }
+        ),
+    }
+'''
+Path("starter/ranking/handler.py").write_text(ranking_code)
+
+# ── 2. recommendation/handler.py ───────────────────────────────────────────────
+reco_code = '''import json
+import logging
+import os
+import time
+from decimal import Decimal
+from typing import Any
+
+import boto3
+from opentelemetry import trace
+
+tracer = trace.get_tracer(__name__)
+
+logger = logging.getLogger()
+logger.setLevel(logging.INFO)
+
+MODEL_ID = os.environ.get("MODEL_ID", "amazon.nova-pro-v1:0")
+COST_LEDGER_TABLE = os.environ.get("COST_LEDGER_TABLE", "CostLedger")
+COST_METRIC_NAMESPACE = os.environ.get("COST_METRIC_NAMESPACE", "LabAgentObservability")
+AGENT_ID = os.environ.get("AGENT_ID", "recommendation")
+
+PRICE_PER_1K_INPUT = 0.0008
+PRICE_PER_1K_OUTPUT = 0.0032
+PRICE_PER_1K_CACHE_READ = 0.00008
+PRICE_PER_1K_CACHE_WRITE = 0.0010
+
+bedrock = boto3.client("bedrock-runtime")
+cloudwatch = boto3.client("cloudwatch")
+dynamodb = boto3.resource("dynamodb")
+ledger = dynamodb.Table(COST_LEDGER_TABLE)
+
+
+def _current_trace_id() -> str:
+    span = trace.get_current_span()
+    ctx = span.get_span_context() if span else None
+    return format(ctx.trace_id, "032x") if ctx and ctx.trace_id else ""
+
+
+def _log(record: dict[str, Any]) -> None:
+    record.setdefault("agent", AGENT_ID)
+    tid = _current_trace_id()
+    if tid:
+        record.setdefault("trace_id", tid)
+    logger.info(json.dumps(record))
+
+
+def _record_cost(
+    conversation_id: str,
+    tier: str,
+    in_tokens: int,
+    out_tokens: int,
+    cache_read: int = 0,
+    cache_write: int = 0,
+) -> float:
+    cost = (
+        (in_tokens / 1000.0) * PRICE_PER_1K_INPUT
+        + (out_tokens / 1000.0) * PRICE_PER_1K_OUTPUT
+        + (cache_read / 1000.0) * PRICE_PER_1K_CACHE_READ
+        + (cache_write / 1000.0) * PRICE_PER_1K_CACHE_WRITE
+    )
+    now_ms = int(time.time() * 1000)
+    ledger.put_item(
+        Item={
+            "agent_id": AGENT_ID,
+            "entry_id": f"{conversation_id}#{now_ms}",
+            "conversation_id": conversation_id,
+            "customer_tier": tier,
+            "model_id": MODEL_ID,
+            "input_tokens": in_tokens,
+            "output_tokens": out_tokens,
+            "cache_read_input_tokens": cache_read,
+            "cache_write_input_tokens": cache_write,
+            "cost_usd": Decimal(str(round(cost, 8))),
+            "timestamp": now_ms,
+        }
+    )
+    cloudwatch.put_metric_data(
+        Namespace=COST_METRIC_NAMESPACE,
+        MetricData=[
+            {
+                "MetricName": "CostUSD",
+                "Dimensions": [
+                    {"Name": "AgentId", "Value": AGENT_ID},
+                    {"Name": "Model", "Value": MODEL_ID},
+                    {"Name": "CustomerTier", "Value": tier},
+                ],
+                "Value": cost,
+                "Unit": "None",
+            }
+        ],
+    )
+    return cost
+
+
+def handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
+    body: dict[str, Any] = (
+        json.loads(event["body"]) if isinstance(event.get("body"), str) else event
+    )
+    ranked: str = body.get("ranked", "")
+    candidate_count: int = int(body.get("candidate_count", 0))
+    conversation_id: str = body.get("conversation_id", "conv-unknown")
+    tier: str = body.get("customer_tier", "standard")
+    instruction_prefix: str = body.get("instruction_prefix", "")
+
+    grounded = candidate_count > 0
+
+    with tracer.start_as_current_span("llm.inference") as span:
+        ask = (
+            "Write a friendly product recommendation for the shopper based on "
+            f"this ranking:\\n{ranked}"
+        )
+        resp = bedrock.converse(
+            modelId=MODEL_ID,
+            messages=[
+                {
+                    "role": "user",
+                    "content": [
+                        {"text": instruction_prefix},
+                        {"cachePoint": {"type": "default"}},
+                        {"text": ask},
+                    ],
+                }
+            ],
+            inferenceConfig={"maxTokens": 256, "temperature": 0.7},
+        )
+        usage = resp["usage"]
+        text = resp["output"]["message"]["content"][0]["text"]
+        in_tok, out_tok = int(usage["inputTokens"]), int(usage["outputTokens"])
+        cache_read = int(usage.get("cacheReadInputTokens", 0))
+        cache_write = int(usage.get("cacheWriteInputTokens", 0))
+
+        cost = _record_cost(
+            conversation_id, tier, in_tok, out_tok, cache_read, cache_write
+        )
+
+        span.set_attribute("gen_ai.request.model", MODEL_ID)
+        span.set_attribute("customer.tier", tier)
+        span.set_attribute("conversation.id", conversation_id)
+        span.set_attribute("recommendation.grounded", grounded)
+        span.set_attribute("gen_ai.usage.input_tokens", in_tok)
+        span.set_attribute("gen_ai.usage.output_tokens", out_tok)
+        span.set_attribute("gen_ai.usage.cache_read_input_tokens", cache_read)
+        span.set_attribute("gen_ai.usage.cache_write_input_tokens", cache_write)
+        span.set_attribute("cost.usd", cost)
+
+        _log(
+            {
+                "turn": "recommendation",
+                "conversation_id": conversation_id,
+                "customer_tier": tier,
+                "grounded": grounded,
+                "input_tokens": in_tok,
+                "output_tokens": out_tok,
+                "cache_read_input_tokens": cache_read,
+                "cache_write_input_tokens": cache_write,
+                "cost_usd": cost,
+                "error": None if grounded else "ungrounded_recommendation",
+            }
+        )
+
+    return {
+        "statusCode": 200,
+        "body": json.dumps(
+            {
+                "conversation_id": conversation_id,
+                "recommendation": text,
+                "grounded": grounded,
+                "cost_usd": cost,
+            }
+        ),
+    }
+'''
+Path("starter/recommendation/handler.py").write_text(reco_code)
+
+# ── 3. retrieval/handler.py (with batch_get_item latency fix) ───────────────────
+retrieval_code = '''import json
+import logging
+import os
+import time
+from decimal import Decimal
+from typing import Any
+
+import boto3
+from opentelemetry import trace
+
+tracer = trace.get_tracer(__name__)
+
+
+def _json_default(obj: Any) -> Any:
+    if isinstance(obj, Decimal):
+        return int(obj) if obj == obj.to_integral_value() else float(obj)
+    raise TypeError(f"Object of type {type(obj).__name__} is not JSON serializable")
+
+
+logger = logging.getLogger()
+logger.setLevel(logging.INFO)
+
+PRODUCT_CORPUS_TABLE = os.environ.get("PRODUCT_CORPUS_TABLE", "ProductCorpus")
+AGENT_ID = os.environ.get("AGENT_ID", "retrieval")
+
+dynamodb = boto3.resource("dynamodb")
+table = dynamodb.Table(PRODUCT_CORPUS_TABLE)
+
+CATEGORY_CANDIDATES = {
+    "running": ["p-1001", "p-1002", "p-1003", "p-1004", "p-1005"],
+    "hiking": ["p-2001", "p-2002", "p-2003"],
+    "clearance": [],
+}
+
+
+def _current_trace_id() -> str:
+    span = trace.get_current_span()
+    ctx = span.get_span_context() if span else None
+    return format(ctx.trace_id, "032x") if ctx and ctx.trace_id else ""
+
+
+def _log(record: dict[str, Any]) -> None:
+    record.setdefault("agent", AGENT_ID)
+    tid = _current_trace_id()
+    if tid:
+        record.setdefault("trace_id", tid)
+    logger.info(json.dumps(record))
+
+
+def handler(event: dict[str, Any], context: Any) -> dict[str, Any]:
+    body: dict[str, Any] = (
+        json.loads(event["body"]) if isinstance(event.get("body"), str) else event
+    )
+    query: str = body.get("query", "running")
+    conversation_id: str = body.get("conversation_id", "conv-unknown")
+    category = query.strip().lower().split()[0] if query.strip() else "running"
+    candidate_ids = CATEGORY_CANDIDATES.get(category, CATEGORY_CANDIDATES["running"])
+
+    with tracer.start_as_current_span("context.retrieval") as span:
+        start = time.time()
+        if candidate_ids:
+            resp = dynamodb.batch_get_item(
+                RequestItems={
+                    PRODUCT_CORPUS_TABLE: {
+                        "Keys": [{"product_id": pid} for pid in candidate_ids]
+                    }
+                }
+            )
+            products = resp.get("Responses", {}).get(PRODUCT_CORPUS_TABLE, [])
+        else:
+            products = []
+        elapsed_ms = int((time.time() - start) * 1000)
+
+        span.set_attribute("retrieval.query", query)
+        span.set_attribute("retrieval.category", category)
+        span.set_attribute("conversation.id", conversation_id)
+        span.set_attribute("retrieval.candidate_count", len(products))
+        span.set_attribute("retrieval.latency_ms", elapsed_ms)
+
+        _log(
+            {
+                "turn": "retrieval",
+                "conversation_id": conversation_id,
+                "query": query,
+                "candidate_count": len(products),
+                "latency_ms": elapsed_ms,
+                "error": None,
+            }
+        )
+
+    return {
+        "statusCode": 200,
+        "body": json.dumps(
+            {
+                "conversation_id": conversation_id,
+                "query": query,
+                "candidates": products,
+                "candidate_count": len(products),
+            },
+            default=_json_default,
+        ),
+    }
+'''
+Path("starter/retrieval/handler.py").write_text(retrieval_code)
+
+# ── 4. supervisor/app.py ───────────────────────────────────────────────────────
+sup = Path("starter/supervisor/app.py")
+s_text = sup.read_text()
+
+s_text = s_text.replace(
+    "# TODO: import the OpenTelemetry trace API and create a module tracer.\n"
+    "#   from opentelemetry import trace\n"
+    "#   tracer = trace.get_tracer(__name__)",
+    "from opentelemetry import context as otel_context, trace\n"
+    "tracer = trace.get_tracer(__name__)",
+    1,
+)
+
+s_text = s_text.replace(
+    '    record.setdefault("agent", "supervisor")\n'
+    '    logger.info(json.dumps(record))',
+    '    record.setdefault("agent", "supervisor")\n'
+    '    span = trace.get_current_span()\n'
+    '    ctx = span.get_span_context() if span else None\n'
+    '    if ctx and ctx.trace_id:\n'
+    '        record.setdefault("trace_id", format(ctx.trace_id, "032x"))\n'
+    '    logger.info(json.dumps(record))',
+    1,
+)
+
+old_worker = '''def _invoke_worker(
+    tool_name: str, function_name: str, payload: dict[str, Any]
+) -> dict[str, Any]:
+    """Invoke a worker Lambda, injecting the cacheable instruction prefix.
+
+    TODO: wrap this worker invocation in a "tool.execute" span and set
+    tool.name, tool.function, and cache.prefix_churn on it.
+    """
+    payload = {**payload, "instruction_prefix": _cacheable_prefix(tool_name)}
+    resp = lambda_client.invoke(
+        FunctionName=function_name,
+        InvocationType="RequestResponse",
+        Payload=json.dumps(payload).encode(),
+    )
+    raw = json.loads(resp["Payload"].read().decode())
+    body = raw.get("body", raw)
+    return json.loads(body) if isinstance(body, str) else body'''
+
+new_worker = '''def _invoke_worker(
+    tool_name: str, function_name: str, payload: dict[str, Any]
+) -> dict[str, Any]:
+    """Invoke a worker Lambda, injecting the cacheable instruction prefix."""
+    with tracer.start_as_current_span("tool.execute") as span:
+        span.set_attribute("tool.name", tool_name)
+        span.set_attribute("tool.function", function_name)
+        span.set_attribute("cache.prefix_churn", PREFIX_CHURN)
+        payload = {**payload, "instruction_prefix": _cacheable_prefix(tool_name)}
+        resp = lambda_client.invoke(
+            FunctionName=function_name,
+            InvocationType="RequestResponse",
+            Payload=json.dumps(payload).encode(),
+        )
+        raw = json.loads(resp["Payload"].read().decode())
+        body = raw.get("body", raw)
+        return json.loads(body) if isinstance(body, str) else body'''
+
+assert old_worker in s_text
+s_text = s_text.replace(old_worker, new_worker, 1)
+
+old_invoke_start = '''    # TODO: wrap the body of this function in a root "agent.invoke" span
+    #   and set agent.name, conversation.id, customer.tier, gen_ai.request.model,
+    #   supervisor.dispatch_mode, and recommendation.grounded on it.
+
+    # Retrieval (RAG) and Ranking are INDEPENDENT (both only need the query), so
+    # they can run concurrently. Recommendation depends on BOTH and follows.
+    retrieval_payload = {"query": query, "conversation_id": conversation_id}
+    ranking_payload = {
+        "query": query,
+        "conversation_id": conversation_id,
+        "customer_tier": tier,
+    }
+
+    if DISPATCH_MODE == "parallel":
+        with futures.ThreadPoolExecutor(max_workers=2) as pool:
+            f_ret = pool.submit(
+                _invoke_worker, "retrieval", RETRIEVAL_FUNCTION, retrieval_payload
+            )
+            f_rank = pool.submit(
+                _invoke_worker, "ranking", RANKING_FUNCTION, ranking_payload
+            )
+            retrieval = f_ret.result()
+            ranking = f_rank.result()
+    else:
+        retrieval = _invoke_worker("retrieval", RETRIEVAL_FUNCTION, retrieval_payload)
+        ranking = _invoke_worker("ranking", RANKING_FUNCTION, ranking_payload)
+
+    candidates = retrieval.get("candidates", [])
+    candidate_count = int(retrieval.get("candidate_count", len(candidates)))
+
+    recommendation = _invoke_worker(
+        "recommendation",
+        RECOMMENDATION_FUNCTION,
+        {
+            "ranked": ranking.get("ranked", ""),
+            "candidate_count": candidate_count,
+            "conversation_id": conversation_id,
+            "customer_tier": tier,
+        },
+    )
+
+    grounded = bool(recommendation.get("grounded", candidate_count > 0))
+
+    _log(
+        {
+            "turn": "supervisor",
+            "conversation_id": conversation_id,
+            "customer_tier": tier,
+            "query": query,
+            "candidate_count": candidate_count,
+            "dispatch_mode": DISPATCH_MODE,
+            "prefix_churn": PREFIX_CHURN,
+            "grounded": grounded,
+            "error": None if grounded else "ungrounded_recommendation",
+        }
+    )'''
+
+new_invoke_start = '''    with tracer.start_as_current_span("agent.invoke") as span:
+        span.set_attribute("agent.name", "supervisor")
+        span.set_attribute("conversation.id", conversation_id)
+        span.set_attribute("customer.tier", tier)
+        span.set_attribute("gen_ai.request.model", MODEL_ID)
+        span.set_attribute("supervisor.dispatch_mode", DISPATCH_MODE)
+
+        retrieval_payload = {"query": query, "conversation_id": conversation_id}
+        ranking_payload = {
+            "query": query,
+            "conversation_id": conversation_id,
+            "customer_tier": tier,
+        }
+
+        if DISPATCH_MODE == "parallel":
+            ctx = otel_context.get_current()
+
+            def _submit_with_ctx(tool_name, fn_name, pl):
+                token = otel_context.attach(ctx)
+                try:
+                    return _invoke_worker(tool_name, fn_name, pl)
+                finally:
+                    otel_context.detach(token)
+
+            with futures.ThreadPoolExecutor(max_workers=2) as pool:
+                f_ret = pool.submit(
+                    _submit_with_ctx, "retrieval", RETRIEVAL_FUNCTION, retrieval_payload
+                )
+                f_rank = pool.submit(
+                    _submit_with_ctx, "ranking", RANKING_FUNCTION, ranking_payload
+                )
+                retrieval = f_ret.result()
+                ranking = f_rank.result()
+        else:
+            retrieval = _invoke_worker("retrieval", RETRIEVAL_FUNCTION, retrieval_payload)
+            ranking = _invoke_worker("ranking", RANKING_FUNCTION, ranking_payload)
+
+        candidates = retrieval.get("candidates", [])
+        candidate_count = int(retrieval.get("candidate_count", len(candidates)))
+
+        recommendation = _invoke_worker(
+            "recommendation",
+            RECOMMENDATION_FUNCTION,
+            {
+                "ranked": ranking.get("ranked", ""),
+                "candidate_count": candidate_count,
+                "conversation_id": conversation_id,
+                "customer_tier": tier,
+            },
+        )
+
+        grounded = bool(recommendation.get("grounded", candidate_count > 0))
+        span.set_attribute("recommendation.grounded", grounded)
+
+        _log(
+            {
+                "turn": "supervisor",
+                "conversation_id": conversation_id,
+                "customer_tier": tier,
+                "query": query,
+                "candidate_count": candidate_count,
+                "dispatch_mode": DISPATCH_MODE,
+                "prefix_churn": PREFIX_CHURN,
+                "grounded": grounded,
+                "error": None if grounded else "ungrounded_recommendation",
+            }
+        )'''
+
+assert old_invoke_start in s_text
+s_text = s_text.replace(old_invoke_start, new_invoke_start, 1)
+sup.write_text(s_text)
+print("All 4 starter files patched successfully!")
+EOF
+python3 -m py_compile starter/ranking/handler.py starter/recommendation/handler.py starter/retrieval/handler.py starter/supervisor/app.py && echo "Syntax OK"
+```
+
+Once that prints `Syntax OK`, deploy all 3 Lambdas + build & push the supervisor:
+
+```bash
+./toolbox/deploy_agent.sh ranking
+./toolbox/deploy_agent.sh retrieval
+./toolbox/deploy_agent.sh recommendation
+./toolbox/build_and_push_supervisor.sh
+```
+Paste the output when `build_and_push_supervisor.sh` finishes!
+
+---
+
+## User (Turn 48) — 2026-12-11 06:05 PM IST (12:35 PM UTC)
+
+how much more steps remaining?
+
+---
+
+## Assistant — 2026-12-11 06:06 PM IST (12:36 PM UTC)
+
+Only **3 quick steps** (~5–10 minutes) remain after the deploy finishes:
+
+1. **Roll the runtime & generate traffic:** run `roll_runtime.sh --dispatch parallel --prefix-churn false`, then `generate_traffic.sh` (`diy7` and `benign`).
+2. **Create the CloudWatch Cost Dashboard & Rate-Based Alarm:** I'll give you two copy-paste `aws cloudwatch` commands for those.
+3. **Click `Validate`** in SimuLearn!
+
+Did the patch and `build_and_push_supervisor.sh` finish? Paste the output if it's done!
+
+---
+
+## User (Turn 49) — 2026-12-11 06:08 PM IST (12:38 PM UTC)
+
+```
+[ec2-user@ip-10-0-0-151 environment]$ python3 - << 'EOF'
+from pathlib import Path
+
+# ── 1. ranking/handler.py ──────────────────────────────────────────────────────
+ranking_code = '''import json
+import logging
+import os
+import time
+from decimal import Decimal
+from typing import Any
+
+import boto3
+from opentelemetry import trace
+
+python3 -m py_compile starter/ranking/handler.py starter/recommendation/handler.py starter/retrieval/handler.py starter/supervisor/app.py && echo "Syntax OK"
+All 4 starter files patched successfully!
+Syntax OK
+[ec2-user@ip-10-0-0-151 environment]$ ./toolbox/deploy_agent.sh ranking
+./toolbox/deploy_agent.sh retrieval
+./toolbox/deploy_agent.sh recommendation
+./toolbox/build_and_push_supervisor.sh
+Source: starter/ranking/handler.py
+Deploying ranking_agent in us-east-1 ...
+{
+    "fn": "ranking_agent",
+    "state": "InProgress",
+    "size": 1947
+}
+Waiting for the function to finish updating ...
+Done. ranking_agent updated from starter/ranking/handler.py.
+Next: ./toolbox/generate_traffic.sh   (then read the new spans in X-Ray)
+Source: starter/retrieval/handler.py
+Deploying retrieval_agent in us-east-1 ...
+{
+    "fn": "retrieval_agent",
+    "state": "InProgress",
+    "size": 1339
+}
+Waiting for the function to finish updating ...
+Done. retrieval_agent updated from starter/retrieval/handler.py.
+Next: ./toolbox/generate_traffic.sh   (then read the new spans in X-Ray)
+Source: starter/recommendation/handler.py
+Deploying recommendation_agent in us-east-1 ...
+{
+    "fn": "recommendation_agent",
+    "state": "InProgress",
+    "size": 1948
+}
+Waiting for the function to finish updating ...
+Done. recommendation_agent updated from starter/recommendation/handler.py.
+Next: ./toolbox/generate_traffic.sh   (then read the new spans in X-Ray)
+Build context: starter/supervisor
+Logging in to ECR 206542258631.dkr.ecr.us-east-1.amazonaws.com ...
+WARNING! Your password will be stored unencrypted in /home/ec2-user/.docker/config.json.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-store
+
+Login Succeeded
+Building + pushing 206542258631.dkr.ecr.us-east-1.amazonaws.com/retail-reco-supervisor:latest (linux/arm64) ...
+[+] Building 377.0s (12/12) FINISHED                                                                                                                               docker-container:lab-builder
+ => [internal] booting buildkit                                                                                                                                                            4.3s
+ => => pulling image moby/buildkit:buildx-stable-1                                                                                                                                         3.5s
+ => => creating container buildx_buildkit_lab-builder0                                                                                                                                     0.8s
+ => [internal] load build definition from Dockerfile                                                                                                                                       0.0s
+ => => transferring dockerfile: 1.34kB                                                                                                                                                     0.0s
+ => WARN: FromPlatformFlagConstDisallowed: FROM --platform flag should not use constant value "linux/arm64" (line 6)                                                                       0.0s
+ => [internal] load metadata for public.ecr.aws/docker/library/python:3.11-slim                                                                                                            0.3s
+ => [internal] load .dockerignore                                                                                                                                                          0.0s
+ => => transferring context: 2B                                                                                                                                                            0.0s
+ => [1/5] FROM public.ecr.aws/docker/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34                                                      2.6s
+ => => resolve public.ecr.aws/docker/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34                                                      0.0s
+ => => sha256:72aeb3316d278fdc1495ac65494a3403da4893a72555bfb0a45972c341114420 249B / 249B                                                                                                 0.0s
+ => => sha256:7a80a2441b042ba00dc50be51fb9f7a3a7bd4a7033bfdcc5f1a797659a2d7a00 1.27MB / 1.27MB                                                                                             0.0s
+ => => sha256:b20826707910bd410b0e6cd6b231e1cd6e0975f7961b3a6256ec9746779fc4c4 14.42MB / 14.42MB                                                                                           0.2s
+ => => sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 30.20MB / 30.20MB                                                                                           0.3s
+ => => extracting sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6                                                                                                  1.3s
+ => => extracting sha256:7a80a2441b042ba00dc50be51fb9f7a3a7bd4a7033bfdcc5f1a797659a2d7a00                                                                                                  0.1s
+ => => extracting sha256:b20826707910bd410b0e6cd6b231e1cd6e0975f7961b3a6256ec9746779fc4c4                                                                                                  0.8s
+ => => extracting sha256:72aeb3316d278fdc1495ac65494a3403da4893a72555bfb0a45972c341114420                                                                                                  0.0s
+ => [internal] load build context                                                                                                                                                          0.0s
+ => => transferring context: 11.15kB                                                                                                                                                       0.0s
+ => [2/5] WORKDIR /app                                                                                                                                                                     0.1s
+ => [3/5] COPY requirements.txt .                                                                                                                                                          0.0s
+ => [4/5] RUN pip install --no-cache-dir -r requirements.txt                                                                                                                             362.7s
+ => [5/5] COPY app.py .                                                                                                                                                                    0.1s 
+ => exporting to image                                                                                                                                                                     6.6s 
+ => => exporting layers                                                                                                                                                                    4.6s 
+ => => exporting manifest sha256:ae4a16c47559c562a3afb5464af99dc45bae7c4cbd2960e4a8efbd4fe967f77d                                                                                          0.0s 
+ => => exporting config sha256:371d57c50c7a94ef1c7dc64f24f2324aabd1346161d29a9084735de10800c612                                                                                            0.0s 
+ => => exporting attestation manifest sha256:20a02a903a60835cc1d02f701fd8aa1950ebf4aafb17efc42eac9842e1c5c321                                                                              0.0s 
+ => => exporting manifest list sha256:642c65be1346bed2f2e7374f2e2bc9aa21221dd7b62799d6be441f7b4c38d412                                                                                     0.0s
+ => => pushing layers                                                                                                                                                                      1.3s
+ => => pushing manifest for 206542258631.dkr.ecr.us-east-1.amazonaws.com/retail-reco-supervisor:latest@sha256:642c65be1346bed2f2e7374f2e2bc9aa21221dd7b62799d6be441f7b4c38d412             0.7s
+ => [auth] sharing credentials for 206542258631.dkr.ecr.us-east-1.amazonaws.com                                                                                                            0.0s
+
+ 1 warning found (use docker --debug to expand):
+ - FromPlatformFlagConstDisallowed: FROM --platform flag should not use constant value "linux/arm64" (line 6)
+Pushed 206542258631.dkr.ecr.us-east-1.amazonaws.com/retail-reco-supervisor:latest
+Next: roll the runtime to the new image with ./roll_runtime.sh
+[ec2-user@ip-10-0-0-151 environment]$ 
+```
+
+---
+
+## Assistant — 2026-12-11 06:09 PM IST (12:39 PM UTC)
+
+Awesome—all 3 Lambdas and the supervisor container are pushed!
+
+Now roll the runtime with both fixes enabled, generate the `diy7` traffic, and check existing CloudWatch dashboards/alarms/log groups so we build the dashboard and rate-based alarm with the exact expected metrics:
+
+```bash
+./toolbox/roll_runtime.sh --dispatch parallel --prefix-churn false
+./toolbox/generate_traffic.sh
+aws cloudwatch list-dashboards --query 'DashboardEntries[].DashboardName'
+aws cloudwatch describe-alarms --query 'MetricAlarms[].AlarmName'
+aws logs describe-log-groups --query 'logGroups[?contains(logGroupName, `supervisor`) || contains(logGroupName, `agent`) || contains(logGroupName, `bedrock`)].logGroupName'
+```
+Paste the output here!
+
+---
+
+## User (Turn 50) — 2026-12-11 06:16 PM IST (12:46 PM UTC)
+
+```
+[ec2-user@ip-10-0-0-151 environment]$ ./toolbox/roll_runtime.sh --dispatch parallel --prefix-churn false
+./toolbox/generate_traffic.sh
+aws cloudwatch list-dashboards --query 'DashboardEntries[].DashboardName'
+aws cloudwatch describe-alarms --query 'MetricAlarms[].AlarmName'
+aws logs describe-log-groups --query 'logGroups[?contains(logGroupName, `supervisor`) || contains(logGroupName, `agent`) || contains(logGroupName, `bedrock`)].logGroupName'
+Resolving runtime id for retail_reco_supervisor ...
+Reading current runtime environment to merge ...
+Merged environment: {"COST_METRIC_NAMESPACE": "LabAgentObservability", "DISPATCH_MODE": "parallel", "GATEWAY_ID": "retail-reco-gateway-v13dv7aglx", "MODEL_ID": "amazon.nova-pro-v1:0", "OTEL_SERVICE_NAME": "retail-recommendation", "PREFIX_CHURN": "false", "RANKING_FUNCTION": "ranking_agent", "RECOMMENDATION_FUNCTION": "recommendation_agent", "RETRIEVAL_FUNCTION": "retrieval_agent", "SUPERVISOR_LOG_GROUP": "/lab/agent-observability/supervisor", "UNIFIED_TRACES_DESTINATION_ENABLED": "true"}
+Updating runtime retail_reco_supervisor-yC8oSb3MCu -> image 206542258631.dkr.ecr.us-east-1.amazonaws.com/retail-reco-supervisor:latest ...
+{
+    "status": "UPDATING",
+    "version": "2"
+}
+Waiting for READY ...
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=UPDATING
+  status=READY
+Done. Runtime rolled (tag=latest, dispatch=parallel, prefix_churn=false).
+Mix=diy7: 4 silent failures = 20%
+Driving 20 sessions at retail_reco_supervisor
+  [diy7-01] query=running shoes  tier=premium  grounded=True
+  [diy7-02] query=running shoes  tier=standard grounded=True
+  [diy7-03] query=hiking boots   tier=premium  grounded=True
+  [diy7-04] query=hiking boots   tier=standard grounded=True
+  [diy7-05] query=running shoes  tier=premium  grounded=True
+  [diy7-06] query=hiking boots   tier=standard grounded=True
+  [diy7-07] query=running shoes  tier=standard grounded=True
+  [diy7-08] query=hiking boots   tier=premium  grounded=True
+  [diy7-09] query=clearance      tier=standard grounded=False
+  [diy7-10] query=running shoes  tier=premium  grounded=True
+  [diy7-11] query=hiking boots   tier=standard grounded=True
+  [diy7-12] query=running shoes  tier=standard grounded=True
+  [diy7-13] query=clearance      tier=premium  grounded=False
+  [diy7-14] query=hiking boots   tier=premium  grounded=True
+  [diy7-15] query=running shoes  tier=premium  grounded=True
+  [diy7-16] query=hiking boots   tier=standard grounded=True
+  [diy7-17] query=clearance      tier=standard grounded=False
+  [diy7-18] query=running shoes  tier=standard grounded=True
+  [diy7-19] query=hiking boots   tier=premium  grounded=True
+  [diy7-20] query=clearance      tier=premium  grounded=False
+
+Done (mix=diy7). grounded=16 ungrounded=4 / 20.
+[
+    "agent-observability-cost"
+]
+[]
+[
+    "/aws/codebuild/supervisor-image-build",
+    "/aws/lambda/obs_supervisor_build_trigger",
+    "/lab/agent-observability/ranking",
+    "/lab/agent-observability/recommendation",
+    "/lab/agent-observability/retrieval",
+    "/lab/agent-observability/supervisor"
+]
+[ec2-user@ip-10-0-0-151 environment]$ 
+```
+
+---
+
+## Assistant — 2026-12-11 06:17 PM IST (12:47 PM UTC)
+
+Everything rolled cleanly and `diy7` ran (`grounded=16 ungrounded=4 / 20`).
+
+Now let's:
+1. Create the two CloudWatch Metric Filters (`UngroundedTurns` and `TotalTurns`) on `/lab/agent-observability/supervisor`.
+2. Create the rate-based alarm **`supervisor-ungrounded-rate`** (`IF(m2 > 0, m1 / m2, 0) > 0.05`, 60s period).
+3. Inspect the existing `agent-observability-cost` dashboard and check X-Ray's service graph + `CostLedger` cache split.
+4. Re-run `generate_traffic.sh` (`diy7`) so the new metric filters capture the 20% ungrounded rate and trip the alarm to **`ALARM`**.
+
+Run this in your VS Code terminal:
+
+```bash
+aws logs put-metric-filter \
+  --log-group-name "/lab/agent-observability/supervisor" \
+  --filter-name "SupervisorUngroundedTurns" \
+  --filter-pattern '{ $.turn = "supervisor" && $.grounded IS FALSE }' \
+  --metric-transformations metricName=UngroundedTurns,metricNamespace=LabAgentObservability,metricValue=1,defaultValue=0
+
+aws logs put-metric-filter \
+  --log-group-name "/lab/agent-observability/supervisor" \
+  --filter-name "SupervisorTotalTurns" \
+  --filter-pattern '{ $.turn = "supervisor" }' \
+  --metric-transformations metricName=TotalTurns,metricNamespace=LabAgentObservability,metricValue=1,defaultValue=0
+
+aws cloudwatch put-metric-alarm \
+  --alarm-name "supervisor-ungrounded-rate" \
+  --alarm-description "Fires when supervisor ungrounded turn rate exceeds 5%" \
+  --evaluation-periods 1 \
+  --datapoints-to-alarm 1 \
+  --threshold 0.05 \
+  --comparison-operator GreaterThanThreshold \
+  --treat-missing-data notBreaching \
+  --metrics '[
+    {"Id":"m1","MetricStat":{"Metric":{"Namespace":"LabAgentObservability","MetricName":"UngroundedTurns"},"Period":60,"Stat":"Sum"},"ReturnData":false},
+    {"Id":"m2","MetricStat":{"Metric":{"Namespace":"LabAgentObservability","MetricName":"TotalTurns"},"Period":60,"Stat":"Sum"},"ReturnData":false},
+    {"Id":"e1","Expression":"IF(m2 > 0, m1 / m2, 0)","Label":"UngroundedRate","ReturnData":true}
+  ]'
+
+echo "=== X-Ray Service Graph ==="
+NOW=$(date +%s)
+aws xray get-service-graph --start-time $((NOW - 900)) --end-time "$NOW" --query 'Services[].{Name:Name,Type:Type}' --output table
+
+echo "=== Dashboard ==="
+aws cloudwatch get-dashboard --dashboard-name "agent-observability-cost" --query 'DashboardBody' --output text | head -c 600
+echo ""
+
+echo "=== Driving diy7 to trip alarm ==="
+./toolbox/generate_traffic.sh
+```
+
+Paste the output here!
+
+---
+
+## User (Turn 51) — 2026-12-11 06:19 PM IST (12:49 PM UTC)
+
+how much is still remaining?
+
+---
+
+## Assistant — 2026-12-11 06:20 PM IST (12:50 PM UTC)
+
+Literally **~2–3 minutes** left:
+
+1. Run the CloudWatch Metric Filter + Alarm + `diy7` block I just sent (paste the output).
+2. Run `./toolbox/generate_traffic.sh --mix benign` so the alarm returns to `OK`.
+3. Click **`Validate`** in SimuLearn!
+
+Run the block above and paste the output here!
+
+---
+
+## User (Turn 52) — 2026-12-11 06:20 PM IST (12:50 PM UTC)
+
+```
+[ec2-user@ip-10-0-0-151 environment]$ aws logs put-metric-filter \
+  --log-group-name "/lab/agent-observability/supervisor" \
+  --filter-name "SupervisorUngroundedTurns" \
+  --filter-pattern '{ $.turn = "supervisor" && $.grounded IS FALSE }' \
+  --metric-transformations metricName=UngroundedTurns,metricNamespace=LabAgentObservability,metricValue=1,defaultValue=0
+
+aws logs put-metric-filter \
+  --log-group-name "/lab/agent-observability/supervisor" \
+  --filter-name "SupervisorTotalTurns" \
+  --filter-pattern '{ $.turn = "supervisor" }' \
+  --metric-transformations metricName=TotalTurns,metricNamespace=LabAgentObservability,metricValue=1,defaultValue=0
+
+aws cloudwatch put-metric-alarm \
+  --alarm-name "supervisor-ungrounded-rate" \
+  --alarm-description "Fires when supervisor ungrounded turn rate exceeds 5%" \
+  --evaluation-periods 1 \
+  --datapoints-to-alarm 1 \
+  --threshold 0.05 \
+  --comparison-operator GreaterThanThreshold \
+  --treat-missing-data notBreaching \
+  --metrics '[
+    {"Id":"m1","MetricStat":{"Metric":{"Namespace":"LabAgentObservability","MetricName":"UngroundedTurns"},"Period":60,"Stat":"Sum"},"ReturnData":false},
+    {"Id":"m2","MetricStat":{"Metric":{"Namespace":"LabAgentObservability","MetricName":"TotalTurns"},"Period":60,"Stat":"Sum"},"ReturnData":false},
+    {"Id":"e1","Expression":"IF(m2 > 0, m1 / m2, 0)","Label":"UngroundedRate","ReturnData":true}
+  ]'
+
+echo "=== X-Ray Service Graph ==="
+NOW=$(date +%s)
+aws xray get-service-graph --start-time $((NOW - 900)) --end-time "$NOW" --query 'Services[].{Name:Name,Type:Type}' --output table
+
+echo "=== Dashboard ==="
+aws cloudwatch get-dashboard --dashboard-name "agent-observability-cost" --query 'DashboardBody' --output text | head -c 600
+echo ""
+
+echo "=== Driving diy7 to trip alarm ==="
+./toolbox/generate_traffic.sh
+=== X-Ray Service Graph ===
+----------------------------------------------------
+|                  GetServiceGraph                 |
++------------------------+-------------------------+
+|          Name          |          Type           |
++------------------------+-------------------------+
+|  Bedrock Runtime       |  AWS::Bedrock Runtime   |
+|  CloudWatch            |  AWS::CloudWatch        |
+|  CostLedger            |  AWS::DynamoDB::Table   |
+|  DynamoDB              |  AWS::DynamoDB          |
+|  ranking_agent         |  AWS::Lambda            |
+|  ranking_agent         |  AWS::Lambda::Function  |
+|  recommendation_agent  |  AWS::Lambda            |
+|  recommendation_agent  |  AWS::Lambda::Function  |
+|  retail-recommendation |  None                   |
+|  retrieval_agent       |  AWS::Lambda            |
+|  retrieval_agent       |  AWS::Lambda::Function  |
++------------------------+-------------------------+
+=== Dashboard ===
+{"widgets":[{"type":"text","x":0,"y":0,"width":24,"height":2,"properties":{"markdown":"# Agent Observability — LLM Cost\nExtend this dashboard: break `CostUSD` down by agent, model, conversation, and customer tier."}},{"type":"metric","x":0,"y":2,"width":12,"height":6,"properties":{"title":"Total CostUSD (all agents)","region":"us-east-1","view":"timeSeries","stat":"Sum","period":300,"metrics":[[{"expression":"SUM(SEARCH('{LabAgentObservability,AgentId,Model,CustomerTier} MetricName=\"CostUSD\"', 'Sum', 300))","label":"Total CostUSD (all agents)","id":"e1"}]]}}]}
+
+=== Driving diy7 to trip alarm ===
+Mix=diy7: 4 silent failures = 20%
+Driving 20 sessions at retail_reco_supervisor
+  [diy7-01] query=running shoes  tier=premium  grounded=True
+  [diy7-02] query=running shoes  tier=standard grounded=True
+  [diy7-03] query=hiking boots   tier=premium  grounded=True
+  [diy7-04] query=hiking boots   tier=standard grounded=True
+  [diy7-05] query=running shoes  tier=premium  grounded=True
+  [diy7-06] query=hiking boots   tier=standard grounded=True
+  [diy7-07] query=running shoes  tier=standard grounded=True
+  [diy7-08] query=hiking boots   tier=premium  grounded=True
+  [diy7-09] query=clearance      tier=standard grounded=False
+  [diy7-10] query=running shoes  tier=premium  grounded=True
+  [diy7-11] query=hiking boots   tier=standard grounded=True
+  [diy7-12] query=running shoes  tier=standard grounded=True
+  [diy7-13] query=clearance      tier=premium  grounded=False
+  [diy7-14] query=hiking boots   tier=premium  grounded=True
+  [diy7-15] query=running shoes  tier=premium  grounded=True
+  [diy7-16] query=hiking boots   tier=standard grounded=True
+  [diy7-17] query=clearance      tier=standard grounded=False
+  [diy7-18] query=running shoes  tier=standard grounded=True
+  [diy7-19] query=hiking boots   tier=premium  grounded=True
+  [diy7-20] query=clearance      tier=premium  grounded=False
+
+Done (mix=diy7). grounded=16 ungrounded=4 / 20.
+[ec2-user@ip-10-0-0-151 environment]$ 
+```
+
+---
+
+## Assistant — 2026-12-11 06:21 PM IST (12:51 PM UTC)
+
+Good thing we checked the dashboard—`agent-observability-cost` only had the total widget and says *"Extend this dashboard: break `CostUSD` down by agent, model, conversation, and customer tier."*
+
+Run this final block to:
+1. Update `agent-observability-cost` with the per-agent, per-tier, and per-model `CostUSD` widgets.
+2. Check that `supervisor-ungrounded-rate` tripped to `ALARM` from `diy7`.
+3. Run `--mix benign` so the alarm stays/returns to `OK` on benign traffic.
+
+```bash
+aws cloudwatch put-dashboard --dashboard-name "agent-observability-cost" --dashboard-body '{
+  "widgets": [
+    {"type":"text","x":0,"y":0,"width":24,"height":2,"properties":{"markdown":"# Agent Observability — LLM Cost\nPer-agent, per-model, and per-tier `CostUSD` breakdown."}},
+    {"type":"metric","x":0,"y":2,"width":12,"height":6,"properties":{"title":"Total CostUSD (all agents)","region":"us-east-1","view":"timeSeries","stat":"Sum","period":300,"metrics":[[{"expression":"SUM(SEARCH(\x27{LabAgentObservability,AgentId,Model,CustomerTier} MetricName=\"CostUSD\"\x27, \x27Sum\x27, 300))","label":"Total CostUSD (all agents)","id":"e1"}]]}},
+    {"type":"metric","x":12,"y":2,"width":12,"height":6,"properties":{"title":"CostUSD by AgentId, Model, CustomerTier","region":"us-east-1","view":"timeSeries","stat":"Sum","period":300,"metrics":[[{"expression":"SEARCH(\x27{LabAgentObservability,AgentId,Model,CustomerTier} MetricName=\"CostUSD\"\x27, \x27Sum\x27, 300)","id":"e1"}]]}},
+    {"type":"metric","x":0,"y":8,"width":12,"height":6,"properties":{"title":"CostUSD by Agent (ranking vs recommendation)","region":"us-east-1","view":"timeSeries","stat":"Sum","period":300,"metrics":[["LabAgentObservability","CostUSD","AgentId","ranking","Model","amazon.nova-pro-v1:0","CustomerTier","premium"],["...","standard"],["...","recommendation","Model","amazon.nova-pro-v1:0","CustomerTier","premium"],["...","standard"]]}},
+    {"type":"metric","x":12,"y":8,"width":12,"height":6,"properties":{"title":"Ungrounded Turn Rate","region":"us-east-1","view":"timeSeries","stat":"Sum","period":60,"metrics":[["LabAgentObservability","UngroundedTurns",{"id":"m1","visible":false}],["LabAgentObservability","TotalTurns",{"id":"m2","visible":false}],[{"expression":"IF(m2 > 0, m1 / m2, 0)","label":"UngroundedRate","id":"e1"}]]}}
+  ]
+}'
+
+echo "=== Alarm state after diy7 ==="
+aws cloudwatch describe-alarms --alarm-names "supervisor-ungrounded-rate" --query 'MetricAlarms[0].{State:StateValue,Reason:StateReason}'
+
+echo "=== Running benign traffic ==="
+./toolbox/generate_traffic.sh --mix benign
+
+echo "=== Waiting 70s for 60s benign window ==="
+sleep 70
+aws cloudwatch describe-alarms --alarm-names "supervisor-ungrounded-rate" --query 'MetricAlarms[0].{State:StateValue,Reason:StateReason}'
+```
+
+Once that finishes, click **`Validate`** in SimuLearn with:
+- **1. Supervisor runtime name:** `retail_reco_supervisor`
+- **2. Silent-failure alarm name:** `supervisor-ungrounded-rate`
 
 ---

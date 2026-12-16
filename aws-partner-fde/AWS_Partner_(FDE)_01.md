@@ -7,7 +7,7 @@
 
 ## User (Turn 1) — 2026-12-08 11:10 AM IST (05:40 AM UTC)
 
-I am about to give this test/challenge help me during it ![image.png](t3-context://v1/image/image_75b0cf0e-19d7-4c74-adef-60fad5d3dd1f)  Okay, first gather all the information you can in this domain
+I am about to give this test/challenge help me during it ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-44530e53-2071-48f3-b6c3-b840845efe79.png)  Okay, first gather all the information you can in this domain
 
 ---
 
@@ -43,6 +43,8 @@ Skills used: research (gathered primary AWS documentation and exam domain patter
 ## User (Turn 2) — 2026-12-08 11:13 AM IST (05:43 AM UTC)
 
 Are we ready?
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-c5c207a9-aea9-401f-a7e3-539f903418d4.png)
 
 ---
 
@@ -98,6 +100,8 @@ Go ahead and start the provisioning/lab whenever you're ready, and paste **Step 
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
 
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-bbe6303f-edb1-4400-8085-e5561e76d8b5.png)
+
 ---
 
 ## Assistant — 2026-12-08 11:24 AM IST (05:54 AM UTC)
@@ -118,6 +122,8 @@ We'll map out the optimal order right away and knock them out cleanly.
 ## User (Turn 5) — 2026-12-08 11:26 AM IST (05:56 AM UTC)
 
 It has started, also I have the AWS console so how are we proceeding??
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-45d60bfe-ec12-40d2-853e-37a468cd67ba.png)
 
 ---
 
@@ -145,6 +151,8 @@ Even though there are no hard blue dependency lines, doing **pipelines/ingestion
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
 
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-842196f8-a2ad-45ae-b2c6-d5c94dde4aa8.png)
+
 ---
 
 ## Assistant — 2026-12-08 11:28 AM IST (05:58 AM UTC)
@@ -171,7 +179,7 @@ Send those over and I'll give you the exact edits to paste, save, and run!
 ## User (Turn 7) — 2026-12-08 11:30 AM IST (06:00 AM UTC)
 
 [Assistant quote](t3-citation://v1/3e359b84-ea25-41e8-a464-352029215263/174261a7-e769-40d5-accb-e9d3d3ad5d59/message%3Aprovider%3Aantigravity%3Anative-item%3Aprovider-instance%253Aantigravity_2%253A5751a9fb-92ba-42b5-b7d1-284cb14a2cb0%253Aturn%253A6%253Aassistant%253A0?text=Open+Saved+queries+and+run%3A%0A%0A%0A%0Aorders-snapshot-history%0A%0A%0Aorders-earliest-snapshot%0A%0A%0A%0A%0A%0A%0ANote+down+the+snapshot+ID+of+the+clean+50%2C000-row+snapshot+%28paste+the+query+output+or+snapshot+ID+here%29.&start=160&end=341&prefix=+anycompany-lakehouse-50d814d0%29+&suffix=+2.+AWS+Glue+%E2%86%92+ETL+jobs+Open+ord) From where?
-![image.png](t3-context://v1/image/image_fb36bc4d-d3a1-4f2d-a250-dffb025d6637)
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-a7ba6480-eafc-4086-8554-93ff6cf2658e.png)
 
 ---
 
@@ -189,6 +197,8 @@ Then inside Query editor:
 ## User (Turn 8) — 2026-12-08 11:32 AM IST (06:02 AM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-5ef29fef-9120-4677-a9d7-738954cd7727.png)
 
 ---
 
@@ -208,6 +218,9 @@ Once you share those, I'll give you the exact edits and snapshot ID to run!
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
 
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-1be16501-37aa-4688-a2ce-4e830e7b4479.png)
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-d88c89ea-e936-40d0-8907-c006d4ee6050.png)
+
 ---
 
 ## Assistant — 2026-12-08 11:35 AM IST (06:05 AM UTC)
@@ -226,6 +239,8 @@ Now go to **AWS Glue → ETL jobs** and send me:
 
 Is it correct
 ?
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-f8c95539-dbc5-47c2-a694-28a327f09c92.png)
 
 ---
 
@@ -299,6 +314,8 @@ spark.sql("""
 job.commit()
 
 ```
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-f1125daf-a33c-4384-bd51-5d0eb7e24983.png)
 
 ---
 
@@ -375,8 +392,16 @@ While `orders-rollback-50d814d0` is running, expand **Challenge E** in Skill Bui
 
 ## User (Turn 13) — 2026-12-08 11:44 AM IST (06:14 AM UTC)
 
-Done they are 50000 ![image.png](t3-context://v1/image/image_61de0f05-86f8-41fe-8046-d43a2beb0f56) 
+Done they are 50000 ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-16d6265d-26e9-47e9-ba1a-38f19152882f.png) 
 Now??
+
+---
+
+## User (Turn 14) — 2026-12-08 11:45 AM IST (06:15 AM UTC)
+
+aLSO THE FULL DIAGRAM IF YOU WANT IT ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-a5414275-8ff8-4023-8b86-f0e281766e4f.png)
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-6052bd45-2a39-412e-b512-33679a954ccd.png)
 
 ---
 
@@ -385,12 +410,6 @@ Now??
 Awesome—**1/7 done** (Challenge F is green)!
 
 Now click **`<`** (or scroll up and expand **Challenge E: Troubleshoot product catalog schema mismatch and query access patterns**) and send me the screenshot.
-
----
-
-## User (Turn 14) — 2026-12-08 11:45 AM IST (06:15 AM UTC)
-
-aLSO THE FULL DIAGRAM IF YOU WANT IT ![image.png](t3-context://v1/image/image_dd82d496-f349-4160-ba76-223f74b330bd)
 
 ---
 
@@ -497,7 +516,7 @@ While those jobs are running, expand **Challenge D** in Skill Builder and send m
 
 ## User (Turn 16) — 2026-12-08 11:53 AM IST (06:23 AM UTC)
 
-i RAN IT IN ATHENA ![image.png](t3-context://v1/image/image_47344f3d-84d0-4ba0-a800-373f5434191c)  IS IT OKAY ? [Assistant quote](t3-citation://v1/3e359b84-ea25-41e8-a464-352029215263/174261a7-e769-40d5-accb-e9d3d3ad5d59/message%3Aprovider%3Aantigravity%3Anative-item%3Aprovider-instance%253Aantigravity_2%253A5751a9fb-92ba-42b5-b7d1-284cb14a2cb0%253Aturn%253A15%253Aassistant%253A0?text=%28quantity+%3D+bigint%29+and+products-partition-validation+%28shows+updated_at_month%29%2C&start=712&end=791&prefix=a%2C+run+products-describe-schema+&suffix=+and+click+Check+on+Challenge+E%21) ??
+i RAN IT IN ATHENA ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-799234a8-0f77-48c2-b30e-dfbda031194e.png)  IS IT OKAY ? [Assistant quote](t3-citation://v1/3e359b84-ea25-41e8-a464-352029215263/174261a7-e769-40d5-accb-e9d3d3ad5d59/message%3Aprovider%3Aantigravity%3Anative-item%3Aprovider-instance%253Aantigravity_2%253A5751a9fb-92ba-42b5-b7d1-284cb14a2cb0%253Aturn%253A15%253Aassistant%253A0?text=%28quantity+%3D+bigint%29+and+products-partition-validation+%28shows+updated_at_month%29%2C&start=712&end=791&prefix=a%2C+run+products-describe-schema+&suffix=+and+click+Check+on+Challenge+E%21) ??
 
 ---
 
@@ -516,6 +535,8 @@ Then expand **Challenge D** (`Configure the vendor file processing pipeline`) an
 ## User (Turn 17) — 2026-12-08 11:54 AM IST (06:24 AM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-1fdd3fba-23bf-4212-a152-55a67abec9c1.png)
 
 ---
 
@@ -571,6 +592,8 @@ Go to **Amazon EventBridge → Rules → Create rule** (on the `default` bus):
 
 wHAT IN HERE?
 
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-11187b75-ac03-4224-911e-bc4583ba51b1.png)
+
 ---
 
 ## Assistant — 2026-12-08 11:58 AM IST (06:28 AM UTC)
@@ -615,7 +638,7 @@ Then send me the **Lambda** code (`vendor-file-validator-50d814d0`) and **Step F
 
 ## User (Turn 19) — 2026-12-08 11:59 AM IST (06:29 AM UTC)
 
-tHERE'S NOTHING LIKE RULE TYPE, SHOULD i GO TO NEXT STEP ![image.png](t3-context://v1/image/image_6bdaaf49-a19d-45a6-a279-7c78a7eb0dab)
+tHERE'S NOTHING LIKE RULE TYPE, SHOULD i GO TO NEXT STEP ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-66ac4de1-8f1e-4a06-b157-625992e8cf0c.png)
 
 ---
 
@@ -631,6 +654,8 @@ Proceed with Step 2 (Event pattern JSON) and Step 3 (Target + Input transformer 
 
 tHERE'S NOTHING LIKE 
 3. - **Execution role:** `Use existing role` → `anycompany-eventbridge-sfn-role-50d814d0` → **Next** → **Next** → **Create rule**.
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-ce6cfcb7-7293-4139-9ebe-506a2d5cbab6.png)
 
 ---
 
@@ -670,6 +695,8 @@ Click **Previous** (back to Step 3: *Select target(s)*), under **Execution role*
 ## User (Turn 22) — 2026-12-08 12:06 PM IST (06:36 AM UTC)
 
 iS THIS WHAT YOU ARE ASKING FOR IN hERE "(Once created, paste the Lambda code for `vendor-file-validator-50d814d0` and the Step Functions JSON for `vendor-file-pipeline-50d814d0`!)"
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-89e3e180-66fa-420a-bbb5-729ba26f3642.png)
 
 ---
 
@@ -731,7 +758,7 @@ def handler(event, context):
     }
 
 ```
-ALSO FOR THE [Assistant quote](t3-citation://v1/3e359b84-ea25-41e8-a464-352029215263/174261a7-e769-40d5-accb-e9d3d3ad5d59/message%3Aprovider%3Aantigravity%3Anative-item%3Aprovider-instance%253Aantigravity_2%253A5751a9fb-92ba-42b5-b7d1-284cb14a2cb0%253Aturn%253A22%253Aassistant%253A0?text=Step+Functions+%E2%86%92+State+machines+%E2%86%92+vendor-file-pipeline-50d814d0+%E2%86%92+Definition+%28or+Edit%29+%E2%86%92+copy+%26+paste+the+JSON+here.&start=223&end=339&prefix=b+%E2%86%92+copy+%26+paste+the+code+here.+&suffix=+)IS THIS OKAY? ![image.png](t3-context://v1/image/image_ea68b971-3460-442c-9e06-38e7cc656c86)
+ALSO FOR THE [Assistant quote](t3-citation://v1/3e359b84-ea25-41e8-a464-352029215263/174261a7-e769-40d5-accb-e9d3d3ad5d59/message%3Aprovider%3Aantigravity%3Anative-item%3Aprovider-instance%253Aantigravity_2%253A5751a9fb-92ba-42b5-b7d1-284cb14a2cb0%253Aturn%253A22%253Aassistant%253A0?text=Step+Functions+%E2%86%92+State+machines+%E2%86%92+vendor-file-pipeline-50d814d0+%E2%86%92+Definition+%28or+Edit%29+%E2%86%92+copy+%26+paste+the+JSON+here.&start=223&end=339&prefix=b+%E2%86%92+copy+%26+paste+the+code+here.+&suffix=+)IS THIS OKAY? ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-c692fb5b-7247-4202-9972-8e8208d6c69b.png)
 
 ---
 
@@ -871,7 +898,7 @@ Expand **Challenge B** in Skill Builder and send me the screenshot!
 
 ## User (Turn 26) — 2026-12-08 12:17 PM IST (06:47 AM UTC)
 
-yES E,D AND F ARE GREEN ![image.png](t3-context://v1/image/image_b85d4b95-d492-456b-a64f-6265b850b6dc) HERE'S B
+yES E,D AND F ARE GREEN ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-0b029e3f-1667-4f4b-8d86-5c62f3df74ea.png) HERE'S B
 
 ---
 
@@ -895,6 +922,8 @@ Once **B** turns green, expand **Challenge G** (*Optimize analytics query perfor
 ## User (Turn 27) — 2026-12-08 12:20 PM IST (06:50 AM UTC)
 
 [User attached one or more files without additional text. Respond using the conversation context and the attached files.]
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-48325af9-0dd4-4dcb-86fd-18ce016f0d7a.png)
 
 ---
 
@@ -925,6 +954,8 @@ Click **Save changes**, then click **Check** on **Challenge B** in Skill Builder
 ## User (Turn 28) — 2026-12-08 12:21 PM IST (06:51 AM UTC)
 
 B IS GREEN, HERE'S G
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-30e8f611-5cb8-46b0-aa6d-f056007427e2.png)
 
 ---
 
@@ -964,6 +995,8 @@ Open **AWS Glue → ETL jobs → `orders-write-mode-fix-50d814d0`** and paste it
 ## User (Turn 29) — 2026-12-08 12:24 PM IST (06:54 AM UTC)
 
 fROM WHERE DO I UPDATE TABLE PROPERTIES?
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-e7a48d61-c96a-435e-b423-def34a281e3c.png)
 
 ---
 
@@ -1030,6 +1063,8 @@ While `orders-write-mode-fix-50d814d0` is running, expand **Challenge C** (*Conf
 
 IT DIDN'T PASS
 
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-aa9b2506-b419-434e-b221-ba9ff5b63bc4.png)
+
 ---
 
 ## Assistant — 2026-12-08 12:30 PM IST (07:00 AM UTC)
@@ -1049,7 +1084,7 @@ While checking that, expand **Challenge C** and send me the screenshot!
 
 ## User (Turn 32) — 2026-12-08 12:31 PM IST (07:01 AM UTC)
 
-dONE, THIS IS C ![image.png](t3-context://v1/image/image_a472ab79-48e9-43b9-8155-47149ec0378f)
+dONE, THIS IS C ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-b3c1b729-de92-47c6-90ae-babc0c80a212.png)
 
 ---
 
@@ -1082,7 +1117,7 @@ Then click **Check** on **Challenge C** in Skill Builder! Once it turns green, e
 
 ## User (Turn 33) — 2026-12-08 12:33 PM IST (07:03 AM UTC)
 
-tHERE'S NOTHING LIKE "Under **Principals → IAM users and roles**, select **`AWSLabsUser-43LkP3DayHF7Z9uUaqRWfo`**."![image.png](t3-context://v1/image/image_0facd690-c1e6-4558-b090-25ebd5943db6)
+tHERE'S NOTHING LIKE "Under **Principals → IAM users and roles**, select **`AWSLabsUser-43LkP3DayHF7Z9uUaqRWfo`**."![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-fff87a56-f1ff-4325-a2b2-9d30f6508d4c.png)
 
 ---
 
@@ -1099,6 +1134,8 @@ Then go to **Data Catalog → Tables and materialized views** (in the left sideb
 ## User (Turn 34) — 2026-12-08 12:35 PM IST (07:05 AM UTC)
 
 WHAT NEXT?
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-1b82a74e-9eb0-468f-88c0-032576b16cdb.png)
 
 ---
 
@@ -1130,6 +1167,8 @@ tHERE'S STILL NO ZONE?
 
 tHERE'S STILL NO ZONE?
 
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-276faa13-84d0-4502-9a24-027b4b26ae2d.png)
+
 ---
 
 ## Assistant — 2026-12-08 12:38 PM IST (07:08 AM UTC)
@@ -1146,6 +1185,8 @@ Click the **`Enter an LF-Tag key`** dropdown under *LF-Tag key-value pair permis
 ## User (Turn 37) — 2026-12-08 12:39 PM IST (07:09 AM UTC)
 
 NOW DO I CHECK THE C?
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-a354b9e1-df71-476e-bf6f-a0a9571920fa.png)
 
 ---
 
@@ -1164,6 +1205,8 @@ Then click **Check** on **Challenge C**! Once it turns green, expand **Challenge
 ## User (Turn 38) — 2026-12-08 12:42 PM IST (07:12 AM UTC)
 
 DONE NOW FOR A?
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-6e92c4a6-f07c-4831-acb9-190eb9f0317d.png)
 
 ---
 
@@ -1203,13 +1246,13 @@ Then click **Check** on **Challenge A** in Skill Builder! (If `customers-region-
 
 ## User (Turn 39) — 2026-12-08 12:46 PM IST (07:16 AM UTC)
 
-1. ![image.png](t3-context://v1/image/image_b305d874-e077-4816-898d-ffb768ade266) 
+1. ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-272cf76e-14af-4c7f-9e18-c7f9aac365e1.png) 
 2. DONE
-3. ![image.png](t3-context://v1/image/image_a9d1e189-e7b7-4a97-b0d1-3c05fa8cb31b)  WHAT HERE NOW?
+3. ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-d33375ca-e5aa-45b6-8e9a-7aa260075ca5.png)  WHAT HERE NOW?
 
 ---
 
-## Assistant — 2026-12-08 12:47 PM IST (07:17 AM UTC)
+## Assistant — 2026-12-08 12:46 PM IST (07:16 AM UTC)
 
 Exact region value is **`us-east`**. On this form:
 
@@ -1233,6 +1276,8 @@ Finally, click **Check** on **Challenge A** in Skill Builder!
 
 WHAT IN HERE?
 
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-12888459-907f-4289-8739-d5bdc52443a5.png)
+
 ---
 
 ## Assistant — 2026-12-08 12:50 PM IST (07:20 AM UTC)
@@ -1253,7 +1298,7 @@ Then click **Check** on **Challenge A** in Skill Builder!
 
 ## User (Turn 41) — 2026-12-08 12:50 PM IST (07:20 AM UTC)
 
-bUT THERE IS NOTHING LIKE YOU ARE TELLIN IN THE GRANT BUTTON ![image.png](t3-context://v1/image/image_8469b16a-ab49-4cb2-a398-e50ce82ca9eb)
+bUT THERE IS NOTHING LIKE YOU ARE TELLIN IN THE GRANT BUTTON ![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-5dff816f-d0e6-4fb3-a206-7ff5a4745bed.png)
 
 ---
 
@@ -1280,6 +1325,8 @@ Then click **Check** on **Challenge A** in Skill Builder!
 
 THERE'S NOTHING LIKE SELECT IN **Data filter permissions**,
 
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-5216ffd8-8c77-493c-acc2-5c0395b5be79.png)
+
 ---
 
 ## Assistant — 2026-12-08 12:54 PM IST (07:24 AM UTC)
@@ -1300,6 +1347,8 @@ Check **`Select`** → **Choose and proceed** → **Grant**, then click **Check*
 
 BUT IT SAYS "No data"
 
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-282c4234-3812-4f7b-b280-370db1f4a395.png)
+
 ---
 
 ## Assistant — 2026-12-08 12:55 PM IST (07:25 AM UTC)
@@ -1317,6 +1366,8 @@ Then click **Check** on **Challenge A**!
 ## User (Turn 44) — 2026-12-08 12:56 PM IST (07:26 AM UTC)
 
 should I do select for both?
+
+![image.png](./images/174261a7-e769-40d5-accb-e9d3d3ad5d59-75152970-f51d-4424-9062-526843b98e40.png)
 
 ---
 
