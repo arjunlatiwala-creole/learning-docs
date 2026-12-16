@@ -1,18 +1,18 @@
 # AWS Partner: Forward Deployed Engineer (FDE) Validated — Labs & Assessments
 
-- **Current Progress:** `500 / 600` points (`1 of 1` pathway requirement complete via **Prove**)
+- **Current Progress:** `600 / 600` points (`2 of 3` pathways complete — **Ground** & **Prove** ✅)
 - **Total Labs / Assessments Listed:** 13 (11 Required, 2 Electives)
 
 ---
 
-## 1. Ground (`2 of 3` Required Complete)
+## 1. Ground (`3 of 3` Required Complete ✅)
 
 *Connect agentic systems to trusted enterprise data, systems, domain ontologies, and business context.*
 
 | # | Lab / Assessment Name | Type | Requirement | Duration | Points | Status | Credly Badge | Conversation Log |
 |---|---|---|---|---|---|---|---|---|
 | 1 | **AWS Data Lakehouse Demonstrated** | Microcredential | Required | 1h 50m | 100 / 100 | ✅ Completed | `AWS Data Lakehouse Demonstrated` | [AWS_Partner_(FDE)_01.md](./AWS_Partner_(FDE)_01.md) |
-| 2 | **AWS Databases for Agentic AI Demonstrated** | Microcredential | Required | 2h 20m | +100 | ⬜ Pending | `AWS Databases for Agentic AI Demonstrated` | — |
+| 2 | **AWS Databases for Agentic AI Demonstrated** | Microcredential | Required | 2h 20m | 100 / 100 | ✅ Completed | `AWS Databases for Agentic AI Demonstrated` | [AWS_Partner_(FDE)_03.md](./AWS_Partner_(FDE)_03.md) |
 | 3 | **AWS SimuLearn: Ontology-Grounded Polyglot Persistence for Agentic Applications** | SimuLearn | Required | 1h | 50 / 50 | ✅ Completed | — | [AWS_Partner_(FDE)_02.md](./AWS_Partner_(FDE)_02.md) |
 | 4 | **AWS Data Streaming Demonstrated** | Microcredential | Elective | 2h 20m | +50 | ⬜ Pending | `AWS Data Streaming Demonstrated` | — |
 
