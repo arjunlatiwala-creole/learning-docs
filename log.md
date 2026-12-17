@@ -5,6 +5,7 @@ Append-only timeline of completed certifications, new projects, and major knowle
 ---
 
 ## 2026-12-17
+- Added `projects/pepsi-project/` (`README.md`, `architecture.md`, `troubleshooting.md`) and exported all 7 `Pepsi-T3-01`–`Pepsi-T3-07` conversation logs (`2,401` messages, `53` embedded PNG screenshots, secrets redacted) into `projects/pepsi-project/conversations/`.
 - Restructured `learning-docs` into a 3-layer agent-friendly knowledge base (`AGENTS.md`, `certifications/`, `projects/`, `notes/`, `wiki/`).
 - Moved `aws-partner-fde/` into `certifications/aws-partner-fde/`.
 
